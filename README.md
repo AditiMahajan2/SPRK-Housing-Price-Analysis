@@ -4,11 +4,11 @@
 Analyze housing data using Python to generate insights.
 
 ## Tasks
-- Data Cleaning
-- Exploratory Data Analysis
-- Visualization
-- Regression Modeling
-- Advanced Machine Learning
+- 1. Data Cleaning
+- 2. Exploratory Data Analysis
+- 3. Visualization
+- 4. Regression Modeling
+- 5. Advanced Machine Learning
 
 ## Tools & Libraries
 - Python
